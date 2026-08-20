@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- displays site properly based on user's device -->
+
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./assets/images/favicon-32x32.png"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Outfit&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Outfit:wght@500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <title>Frontend Mentor | Grid landing page</title>
+
+    <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+    <style>
+      .attribution {
+        font-size: 11px;
+        text-align: center;
+      }
+      .attribution a {
+        color: hsl(228, 45%, 44%);
+      }
+    </style>
+    <script defer src="script.js"></script>
+  </head>
+  <body>
+    <div class="container">
+      <!-- Nav -->
+      <nav class="nav-bar">
+        <span class="nav-bar__left-side">
+          <img src="./assets/images/favicon-32x32.png" alt="favicon" />
+          <p>Bridge Collective</p>
+        </span>
+        <span class="nav-bar__right-side">
+          <button class="menu-btn" type="button">
+            <img src="./assets/images/icon-menu.svg" alt="menu" />
+          </button>
+        </span>
+      </nav>
+
+      <!-- Hero -->
+      <div class="left-side">
+        <p class="main-par">
+          A classroom<br />
+          for every child.
+        </p>
+
+        <p class="lower-par">
+          We fund the schools, train the teachers, and measure what works — so
+          every child we reach today becomes a graduate tomorrow.
+        </p>
+      </div>
+
+      <div class="right-side">
+        <div class="cell1">
+          <div class="top">
+            <img
+              class="icons"
+              src="./assets/images/icon-sparkle.svg"
+              alt="sparkle"
+            />
+            <p class="numbers">2.4M</p>
+          </div>
+          <div class="bottom">
+            <p class="bold-par">Students reached</p>
+            <p class="footer-par">Across 31 countries since 2011.</p>
+          </div>
+        </div>
+        <div class="cell2">
+          <div class="top">
+            <img class="icons" src="./assets/images/icon-plus.svg" alt="plus" />
+            <p class="numbers">1,284</p>
+          </div>
+          <div class="bottom">
+            <p class="bold-par">Schools partnered</p>
+            <p class="footer-par">In 14 countries, from Kenya to Guatemala.</p>
+          </div>
+        </div>
+        <div class="cell3">
+          <div class="top">
+            <img
+              class="icons"
+              src="./assets/images/icon-arrow-right.svg"
+              alt="arrow-right"
+            />
+            <p class="numbers">38K</p>
+          </div>
+          <div class="bottom">
+            <p class="bold-par">Teachers trained</p>
+            <p class="footer-par">
+              Equipped with modern tools and methodology.
+            </p>
+          </div>
+        </div>
+        <div class="cell4">
+          <div class="top">
+            <img
+              class="icons"
+              src="./assets/images/icon-trending-up.svg"
+              alt="trending-up"
+            />
+            <p class="numbers">3.1×</p>
+          </div>
+          <div class="bottom">
+            <p class="bold-par">Graduation lift</p>
+            <p class="footer-par">
+              Partner schools outperform national averages 3x.
+            </p>
+          </div>
+        </div>
+      </div>
+      <div class="menu-panel">
+        <a href="#">About</a>
+        <a href="#">Our Work</a>
+        <a href="#">Partners</a>
+        <a href="#">Annual Report</a>
+        <a href="#">Donate</a>
+      </div>
+
+      <!-- Footer -->
+      <footer class="footer">
+        <span>
+          <p class="left-side__foot">© 2026 Bridge Collective</p>
+        </span>
+        <span><p class="right-side__foot">Registered charity 12345678</p></span>
+      </footer>
+
+      <!-- Menu panel — hidden until the hamburger is activated -->
+    </div>
+
+    <div class="attribution">
+      Challenge by
+      <a href="https://www.frontendmentor.io?ref=challenge">Frontend Mentor</a>.
+      Coded by <a href="#">Arian</a>.
+    </div>
+  </body>
+</html>

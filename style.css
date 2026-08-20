@@ -1,0 +1,264 @@
+body {
+  font-family: "Inter", sans-serif;
+}
+
+.container {
+  max-width: 1440px;
+  width: 100%;
+  margin: 50px auto;
+  background-color: hsl(220, 100%, 64%);
+  color: white;
+  display: grid;
+  grid-template-columns: 2fr 2fr;
+  grid-template-rows: 1fr 6fr 1fr;
+  gap: 1px;
+  box-shadow: 0px 10px 10px #8888;
+  position: relative;
+}
+
+.nav-bar {
+  display: flex;
+  justify-content: space-between;
+  background-color: hsl(228, 99%, 56%);
+  grid-column: 1/-1;
+  padding: 20px 40px;
+  transition: background-color 0.3s ease-in-out;
+}
+
+.nav-bar__menu-active {
+  background-color: hsl(228, 100%, 60%);
+}
+
+.nav-bar__left-side {
+  display: flex;
+  font-size: 14px;
+  color: rgba(255, 255, 255, 0.7);
+  align-items: center;
+}
+
+.nav-bar__left-side > img {
+  padding: 5px;
+  width: 15px;
+  height: 15px;
+}
+
+.nav-bar__right-side {
+  padding: 20px 10px;
+}
+
+.menu-btn {
+  background-color: hsl(228, 99%, 56%);
+  border: none;
+  cursor: pointer;
+  transition: background-color 0.3s ease-out;
+}
+
+.menu-btn__active {
+  background-color: hsl(228, 100%, 60%);
+}
+
+.left-side {
+  background-color: hsl(228, 99%, 56%);
+  grid-column: 1/2;
+  padding: 200px 90px 0px 20px;
+}
+
+.main-par {
+  font-size: 60px;
+  margin: 30px;
+}
+
+.lower-par {
+  margin-left: 30px;
+  margin-right: 40px;
+  line-height: 25px;
+  color: rgba(255, 255, 255, 0.7);
+}
+
+.right-side {
+  grid-column: 2/-1;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  grid-template-rows: 1fr 1fr;
+}
+
+.cell1,
+.cell2,
+.cell3,
+.cell4 {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.cell1 {
+  background-color: hsl(228, 99%, 56%);
+  border-right: 1px solid hsl(220, 100%, 64%);
+  display: flex;
+  flex-direction: column;
+}
+
+.cell2 {
+  background-color: hsl(228, 99%, 56%);
+}
+
+.cell3 {
+  background-color: hsl(228, 99%, 56%);
+  border-right: 1px solid hsl(220, 100%, 64%);
+  border-top: 1px solid hsl(220, 100%, 64%);
+}
+
+.cell4 {
+  background-color: hsl(228, 99%, 56%);
+  border-top: 1px solid hsl(220, 100%, 64%);
+}
+
+.top {
+  display: flex;
+  justify-content: space-between;
+
+  padding: 10px 15px;
+}
+
+.top p {
+  font-size: 2.5rem;
+}
+
+.bottom {
+  padding: 16px;
+  margin: 2px;
+}
+
+.numbers {
+  margin: 5px;
+}
+
+.icons {
+  width: 30px;
+  height: 30px;
+  margin: 10px;
+}
+
+.bold-par {
+  padding: 5px;
+  margin: 5px;
+  line-height: 1px;
+}
+
+.footer-par {
+  padding: 5px;
+  margin: 5px;
+  color: rgba(255, 255, 255, 0.7);
+  font-size: 13px;
+}
+
+.footer {
+  background-color: hsl(228, 99%, 56%);
+  grid-column: 1/-1;
+  display: flex;
+  justify-content: space-between;
+}
+
+.footer > span {
+  padding: 20px 10px 20px 10px;
+  margin: 10px;
+  color: rgba(255, 255, 255, 0.7);
+}
+
+.menu-panel {
+  z-index: 1;
+  position: absolute;
+  right: 1px;
+  top: 113px;
+  background-color: hsl(228, 100%, 60%);
+  display: flex;
+  flex-direction: column;
+  justify-content: stretch;
+  padding: 20px;
+  width: 320px;
+  height: 746px;
+  text-align: end;
+  visibility: hidden;
+  opacity: 0;
+  transition: all 0.3s ease-in-out;
+}
+
+.menu-panel--show {
+  visibility: visible;
+  opacity: 1;
+}
+
+.menu-panel > a {
+  color: white;
+  text-decoration: none;
+  padding: 5px 0;
+  font-size: 20px;
+}
+
+.menu-panel > a:hover {
+  text-decoration: underline;
+}
+
+@media (max-width: 768px) {
+  .container {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+
+    justify-content: stretch;
+  }
+
+  .main-par {
+    margin: 20px;
+    font-size: 60px;
+    text-align: center;
+  }
+
+  .lower-par {
+    padding-bottom: 30px;
+    padding-left: 15px;
+    font-size: 18px;
+    text-align: center;
+  }
+
+  .left-side {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 0px;
+  }
+
+  .right-side {
+    grid-template-columns: 1fr;
+  }
+
+  .cell1,
+  .cell2,
+  .cell3,
+  .cell4 {
+    border-top: 1px solid hsl(220, 100%, 64%);
+    min-height: 400px;
+  }
+
+  .bottom > p {
+    font-size: 17px;
+  }
+
+  .footer > span {
+    display: flex;
+    padding: 10px;
+    margin: 10px;
+    text-align: center;
+  }
+
+  .menu-panel {
+    align-items: center;
+    top: 110px;
+    width: 91%;
+    height: 13.5%;
+  }
+
+  .menu-panel > a {
+    font-size: 30px;
+  }
+}
